@@ -15,7 +15,7 @@ variables on top of what's already set in the instructions provided.
 
 1. If you're using a development cluster, you'll likely need to set:
 ```
-SKIP_TLS_VALIDATION=true
+CONNECTOR_SKIP_TLS_VALIDATION=true
 ```
 2. Depending on which registries you have access to, you will need to overwrite the
 default Connector/Neptune/Trident-ACP registries:
