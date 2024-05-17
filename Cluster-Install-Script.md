@@ -1,4 +1,3 @@
-# (BETA) Astra Cluster Install Script
 The cluster install script will manage an arch3.0 cluster in one go.
 It will also install/upgrade Trident and enable ACP if required/desired.
 
