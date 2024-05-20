@@ -29,7 +29,7 @@ TRIDENT_ACP_IMAGE_REPO=oss-docker-trident-staging/astra/trident-acp
 You may have to send a request to netappeng to get access to one or both of these:
 > - `docker-astra-control-staging/arch30/neptune`: for connector/neptune images
 > - `oss-docker-trident-staging/astra`: for the trident-acp image
-from netappeng if your SSO doesn't have permission.
+
 3. If you want to use specific image tags, you can do so as well:
 ```
 CONNECTOR_OPERATOR_IMAGE_TAG=202405141943-main
