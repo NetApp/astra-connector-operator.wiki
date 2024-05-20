@@ -26,7 +26,7 @@ TRIDENT_ACP_IMAGE_REGISTRY=netappdownloads.jfrog.io
 TRIDENT_ACP_IMAGE_REPO=oss-docker-trident-staging/astra/trident-acp
 ```
 > Note on JFrog access: dev permissions are a bit of a mess when it comes to JFrog.
-You may have to send a request to netappeng to get access to one or both of these:
+You may have to send a request to netappeng asking for access to one or both of these JFrog repos:
 > - `docker-astra-control-staging/arch30/neptune`: for connector/neptune images
 > - `oss-docker-trident-staging/astra`: for the trident-acp image
 
