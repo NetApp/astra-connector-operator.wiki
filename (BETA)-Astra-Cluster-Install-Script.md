@@ -38,7 +38,7 @@ and set the appropriate environment variable:
 IMAGE_PULL_SECRET=my-pull-secret
 ```
 5. And because this is a lot to do in one command, you can put all of environment variables
-in a file (see [install-example-config.env](install-example-config.env)) and replace them with:
+in a file (see [install-example-config.env](./cluster-install/install-example-config.env)) and replace them with:
 ```
 CONFIG_FILE=/path/to/my-config.env
 ```
