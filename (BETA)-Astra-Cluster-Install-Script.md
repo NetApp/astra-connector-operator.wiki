@@ -62,7 +62,7 @@ Note: DRY_RUN is set to true by default. Once you're ready to test the script fo
 just set DRY_RUN=false.
 
 ## Tips and Tricks
-- If you don't want the script mucking around your existing Trident installation, set `DO_NOT_MODIFY_EXISTING_TRIDENT=true` (see [202405211614-main](https://github.com/NetApp/astra-connector-operator/releases/tag/202405211614-main))
+- If you don't want the script mucking around your existing Trident installation, set `DO_NOT_MODIFY_EXISTING_TRIDENT=true` (added in [202405211614-main](https://github.com/NetApp/astra-connector-operator/releases/tag/202405211614-main))
 
 ## Development Style Guide
 - Global variables are in full upper case, e.g. `MY_VARIABLE`
